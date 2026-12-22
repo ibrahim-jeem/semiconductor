@@ -1,3 +1,9 @@
 # Cadence license/key files
 xrun.key
 **/xrun.key
+
+# Cadence generated files
+**/xcelium.d/
+**/.simvision/
+**/waves.shm/
+**/xrun.key

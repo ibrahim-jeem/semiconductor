@@ -1,0 +1,51 @@
+
+
+Working Directory = /home/B3_Ibrahim/BATCH03/MY_MAC_4X4/synth
+QoS Summary for MAC_4BIT
+================================================================================
+Metric                          generic         map             final          
+================================================================================
+Slack (ps):                     3,839           3,759           3,759
+  R2R (ps):                     3,839           3,759           3,759
+  I2R (ps):                     4,888           4,912           4,912
+  R2O (ps):                     4,785           4,872           4,872
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                  no_value        no_value        no_value
+TNS (ps):                           0               0               0
+  R2R (ps):                         0               0               0
+  I2R (ps):                         0               0               0
+  R2O (ps):                         0               0               0
+  I2O (ps):                  no_value        no_value        no_value
+  CG  (ps):                  no_value        no_value        no_value
+Failing Paths:                      0               0               0
+Cell Area:                        609             212             212
+Total Cell Area:                  609             212             212
+Leaf Instances:                   188              66              66
+Total Instances:                  188              66              66
+Utilization (%):                 0.00            0.00            0.00
+Tot. Net Length (um):        no_value        no_value        no_value
+Avg. Net Length (um):        no_value        no_value        no_value
+Route Overflow H (%):        no_value        no_value        no_value
+Route Overflow V (%):        no_value        no_value        no_value
+MBCI(%) (bits/gate) :            0.00            0.00            0.00
+Norm Cong Hotspot Area:
+  Max Cong:                  no_value        no_value        no_value
+  Tot Cong:                  no_value        no_value        no_value
+================================================================================
+CPU  Runtime (h:m:s):        00:00:17        00:00:12        00:00:01
+Real Runtime (h:m:s):        00:00:17        00:00:11        00:00:02
+CPU  Elapsed (h:m:s):        00:00:27        00:00:38        00:00:39
+Real Elapsed (h:m:s):        00:00:21        00:00:31        00:00:33
+Memory (MB):                  1562.80         1537.42         1538.24
+================================================================================
+================================================================================
+Flow Settings:
+================================================================================
+Total Runtime (h:m:s): 00:00:30
+Total Memory (MB):     1546.25
+Executable Version:    21.18-s082_1
+================================================================================
+Total Cell Area =  Cell Area + Physical Cell Area
+Total Instances =  Leaf Instances + Physical Instances
+
+

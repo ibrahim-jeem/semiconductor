@@ -1,0 +1,34 @@
+xrun(64): 23.03-s011: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s011: Started on Nov 28, 2026 at 12:46:49 +06
+xrun
+	-sv
+	-access +rwc
+	rtl/top.sv
+	tb/TB_top.sv
+Recompiling... reason: file './tb/TB_top.sv' is newer than expected.
+	expected: Sat Nov 28 12:27:45 2026
+	actual:   Sat Nov 28 12:46:31 2026
+file: tb/TB_top.sv
+	module worklib.TB_top:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+xmelab: *W,CUSRCH: Resolved design unit 'add' at 'U1' to 'worklib.add:module' through a global search of all libraries.
+xmelab: *W,CUSRCH: Resolved design unit 'sub' at 'U2' to 'worklib.sub:module' through a global search of all libraries.
+xmelab: *W,CUSRCH: Resolved design unit 'and_op' at 'U3' to 'worklib.and_op:module' through a global search of all libraries.
+xmelab: *W,CUSRCH: Resolved design unit 'or_op' at 'U4' to 'worklib.or_op:module' through a global search of all libraries.
+xmelab: *W,CUSRCH: Resolved design unit 'p_enc' at 'U5' to 'worklib.p_enc:module' through a global search of all libraries.
+xmelab: *W,CUSRCH: Resolved design unit 'mux_4to1' at 'U6' to 'worklib.mux_4to1:module' through a global search of all libraries.
+	Top level design units:
+		TB_top
+	Building instance overlay tables: ..
+        error = $error;
+                     |
+xmelab: *E,NOTSYF (./tb/TB_top.sv,88|21): System task was invoked like a function (it has no return value) [2.7.4(IEEE Std 1364-2001)].
+        error = $error + 1;
+                     |
+xmelab: *E,NOTSYF (./tb/TB_top.sv,92|21): System task was invoked like a function (it has no return value) [2.7.4(IEEE Std 1364-2001)].
+.................. Done
+xrun: *E,ELBERR: Error (*E) or soft error (*SE) occurred during elaboration (status 1), exiting.
+TOOL:	xrun(64)	23.03-s011: Exiting on Nov 28, 2026 at 12:46:50 +06  (total: 00:00:01)

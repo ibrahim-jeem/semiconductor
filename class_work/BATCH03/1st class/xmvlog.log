@@ -1,0 +1,9 @@
+xmvlog(64): 23.03-s011: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+xmvlog: *E,COFILE: cannot open source file 'rtl/add.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/sub.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/and.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/or.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/p_enc.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/mux_4to1.sv'.
+xmvlog: *E,COFILE: cannot open source file 'rtl/top.sv'.
+xmvlog: *E,COFILE: cannot open source file 'tb/TB_top.sv'.

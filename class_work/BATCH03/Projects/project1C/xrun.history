@@ -1,0 +1,15 @@
+s1(04Dec2026:12:04:19):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s2(04Dec2026:12:04:36):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s3(04Dec2026:23:12:31):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s4(04Dec2026:23:24:20):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s5(04Dec2026:23:24:39):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s6(04Dec2026:23:25:01):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s7(04Dec2026:23:26:02):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s8(04Dec2026:23:32:14):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s9(04Dec2026:23:50:36):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s10(04Dec2026:23:52:19):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s11(18Dec2026:22:25:06):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s12(18Dec2026:22:29:52):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s13(18Dec2026:22:30:12):  xrun -sv -access +rwc rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s14(18Dec2026:22:33:02):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 
+s15(19Dec2026:09:40:52):  xrun -sv -access +rwc +gui rtl/alu_1c.sv tb/tb_alu_1c.sv 

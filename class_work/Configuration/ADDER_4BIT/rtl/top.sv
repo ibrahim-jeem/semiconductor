@@ -15,7 +15,7 @@ Citation Example:
 "This project uses work from S. M. Rizvi, "4bit Adder", RTL Design, Verification, Synthesis & PnR for Digital VLSI Design, American International University-Bangladesh, Dhaka, Bangladesh, 2026."
 */
 /////////////////////////////////////////////////////////////////////////////////////////
-
+`timescale 1ns/1ps
 module ADDER_4BIT
 (input logic [3:0] A, B,
 output logic [3:0] SUM,

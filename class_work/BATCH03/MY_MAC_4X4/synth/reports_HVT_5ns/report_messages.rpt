@@ -1,0 +1,11 @@
+  =================
+   Message Summary
+  =================
+----------------------------------------------------------------------------------------------------------------------
+|    Id     |  Sev   |Count |                                     Message Text                                       |
+----------------------------------------------------------------------------------------------------------------------
+| CHKTIM-19 |Warning |    3 |Violating paths are less than num_paths/max_paths.                                      |
+|           |        |      |The timing query has number of violating paths less than requested num_paths/max_paths. |
+| RPT-16    |Info    |    4 |Joules engine is used.                                                                  |
+| SYNTH-8   |Info    |    1 |Done incrementally optimizing.                                                          |
+----------------------------------------------------------------------------------------------------------------------

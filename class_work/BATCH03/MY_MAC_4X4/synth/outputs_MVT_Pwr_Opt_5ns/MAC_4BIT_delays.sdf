@@ -1,0 +1,969 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 3.0")
+  (DESIGN      "MAC_4BIT")
+  (DATE        "Sat Dec 19 12:56:40 +06 2026")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "21.18-s082_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::0.9)
+  (PROCESS     "::1.0")
+  (TEMPERATURE ::125.0)
+  (TIMESCALE   1ns)
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE A_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE A_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE A_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE B_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE B_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE A_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE B_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE B_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.248) (::0.309))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.037))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.065))
+        (SETUP (posedge D) (posedge CK) (::0.181))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[6\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.239) (::0.295))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.245) (::0.300))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.237) (::0.291))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[7\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.231) (::0.282))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[4\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.245) (::0.300))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.245) (::0.300))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.245) (::0.300))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "DFFQXLHVT")
+     (INSTANCE Y_reg\[5\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CK (::0.000))
+          (PORT D (::0.000))
+          (IOPATH CK Q (::0.239) (::0.295))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (negedge D) (posedge CK) (::0.012))
+        (HOLD (posedge D) (posedge CK) (::0.000))
+        (SETUP (negedge D) (posedge CK) (::0.094))
+        (SETUP (posedge D) (posedge CK) (::0.215))
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g21__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g22__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g23__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.110) (::0.089))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g24__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g25__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g26__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g27__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.122) (::0.091))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2BXLHVT")
+     (INSTANCE g28__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT AN (::0.000))
+          (PORT B (::0.000))
+          (IOPATH B Y (::0.038) (::0.028))
+          (IOPATH AN Y (::0.124) (::0.096))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g853__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.270) (::0.217))
+          (IOPATH B Y (::0.226) (::0.165))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g854__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.305) (::0.210))
+          (IOPATH A CO (::0.336) (::0.217))
+          (IOPATH B CO (::0.324) (::0.217))
+          (IOPATH CI S (::0.416) (::0.400))
+          (IOPATH A S (::0.462) (::0.447))
+          (IOPATH B S (::0.443) (::0.430))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g855__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.308) (::0.214))
+          (IOPATH A CO (::0.336) (::0.220))
+          (IOPATH B CO (::0.329) (::0.224))
+          (IOPATH CI S (::0.416) (::0.400))
+          (IOPATH A S (::0.459) (::0.444))
+          (IOPATH B S (::0.446) (::0.433))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g856__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.308) (::0.214))
+          (IOPATH A CO (::0.339) (::0.222))
+          (IOPATH B CO (::0.319) (::0.228))
+          (IOPATH CI S (::0.416) (::0.400))
+          (IOPATH A S (::0.462) (::0.447))
+          (IOPATH B S (::0.435) (::0.423))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g857__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.308) (::0.214))
+          (IOPATH A CO (::0.339) (::0.222))
+          (IOPATH B CO (::0.319) (::0.228))
+          (IOPATH CI S (::0.416) (::0.400))
+          (IOPATH A S (::0.462) (::0.447))
+          (IOPATH B S (::0.435) (::0.423))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g858__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.312) (::0.217))
+          (IOPATH A CO (::0.339) (::0.222))
+          (IOPATH B CO (::0.333) (::0.226))
+          (IOPATH CI S (::0.424) (::0.410))
+          (IOPATH A S (::0.467) (::0.454))
+          (IOPATH B S (::0.454) (::0.442))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g859__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.301) (::0.221))
+          (IOPATH A CO (::0.342) (::0.225))
+          (IOPATH B CO (::0.330) (::0.224))
+          (IOPATH CI S (::0.415) (::0.399))
+          (IOPATH A S (::0.470) (::0.457))
+          (IOPATH B S (::0.451) (::0.440))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g860__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.308) (::0.215))
+          (IOPATH A CO (::0.339) (::0.222))
+          (IOPATH B CO (::0.319) (::0.228))
+          (IOPATH CI S (::0.416) (::0.400))
+          (IOPATH A S (::0.462) (::0.447))
+          (IOPATH B S (::0.435) (::0.423))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XNOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g861__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.268) (::0.214))
+          (IOPATH B Y (::0.226) (::0.165))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g862__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.308) (::0.214))
+          (IOPATH A CO (::0.332) (::0.229))
+          (IOPATH B CO (::0.329) (::0.224))
+          (IOPATH CI S (::0.424) (::0.409))
+          (IOPATH A S (::0.464) (::0.450))
+          (IOPATH B S (::0.454) (::0.442))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g863__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.295) (::0.214))
+          (IOPATH A CO (::0.327) (::0.222))
+          (IOPATH B CO (::0.324) (::0.217))
+          (IOPATH CI S (::0.415) (::0.399))
+          (IOPATH A S (::0.462) (::0.448))
+          (IOPATH B S (::0.451) (::0.440))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g864__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.306) (::0.223))
+          (IOPATH A CO (::0.333) (::0.229))
+          (IOPATH B CO (::0.359) (::0.241))
+          (IOPATH CI S (::0.418) (::0.404))
+          (IOPATH A S (::0.462) (::0.448))
+          (IOPATH B S (::0.480) (::0.468))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g865__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.306) (::0.228))
+          (IOPATH A CO (::0.372) (::0.300))
+          (IOPATH B CO (::0.319) (::0.228))
+          (IOPATH CI S (::0.414) (::0.398))
+          (IOPATH A S (::0.493) (::0.480))
+          (IOPATH B S (::0.435) (::0.423))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g866__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.302) (::0.221))
+          (IOPATH A CO (::0.330) (::0.227))
+          (IOPATH B CO (::0.368) (::0.248))
+          (IOPATH CI S (::0.418) (::0.404))
+          (IOPATH A S (::0.462) (::0.448))
+          (IOPATH B S (::0.492) (::0.481))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g867__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.332) (::0.231))
+          (IOPATH A CO (::0.333) (::0.229))
+          (IOPATH B CO (::0.324) (::0.231))
+          (IOPATH CI S (::0.442) (::0.429))
+          (IOPATH A S (::0.462) (::0.448))
+          (IOPATH B S (::0.445) (::0.434))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ADDFX1HVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g868__2346)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (PORT CI (::0.000))
+          (IOPATH CI CO (::0.332) (::0.231))
+          (IOPATH A CO (::0.333) (::0.229))
+          (IOPATH B CO (::0.324) (::0.231))
+          (IOPATH CI S (::0.442) (::0.429))
+          (IOPATH A S (::0.462) (::0.448))
+          (IOPATH B S (::0.445) (::0.434))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g869__1666)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.098) (::0.080))
+          (IOPATH B Y (::0.071) (::0.072))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AOI21XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g870__7410)
+     (DELAY
+        (ABSOLUTE
+          (PORT A0 (::0.000))
+          (PORT A1 (::0.000))
+          (PORT B0 (::0.000))
+          (IOPATH A0 Y (::0.180) (::0.199))
+          (IOPATH B0 Y (::0.143) (::0.149))
+          (IOPATH A1 Y (::0.170) (::0.180))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g871__6417)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.326) (::0.246))
+          (IOPATH B Y (::0.244) (::0.204))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g872__5477)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.326) (::0.246))
+          (IOPATH B Y (::0.244) (::0.204))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "XOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g873__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.331) (::0.251))
+          (IOPATH B Y (::0.249) (::0.208))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g874__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.082) (::0.069))
+          (IOPATH B Y (::0.071) (::0.055))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g875__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.193) (::0.118))
+          (IOPATH B Y (::0.173) (::0.111))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g876__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.163) (::0.097))
+          (IOPATH B Y (::0.140) (::0.082))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g877__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.163) (::0.097))
+          (IOPATH B Y (::0.140) (::0.082))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g878__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.176) (::0.107))
+          (IOPATH B Y (::0.164) (::0.096))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NOR2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g879__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.175) (::0.102))
+          (IOPATH B Y (::0.152) (::0.087))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g880__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.089) (::0.146))
+          (IOPATH B Y (::0.084) (::0.126))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g881__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.089) (::0.146))
+          (IOPATH B Y (::0.084) (::0.126))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g882__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.092) (::0.156))
+          (IOPATH B Y (::0.087) (::0.137))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g883__1705)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g884__5122)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g885__8246)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g886__7098)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g887__6131)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g888__1881)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.089) (::0.146))
+          (IOPATH B Y (::0.084) (::0.126))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g889__5115)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.089) (::0.146))
+          (IOPATH B Y (::0.084) (::0.126))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g890__7482)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.194) (::0.121))
+          (IOPATH B Y (::0.175) (::0.114))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g891__4733)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.092) (::0.156))
+          (IOPATH B Y (::0.087) (::0.137))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g892__6161)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.089) (::0.146))
+          (IOPATH B Y (::0.084) (::0.126))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "NAND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g893__9315)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.092) (::0.156))
+          (IOPATH B Y (::0.087) (::0.137))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g894__9945)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "AND2XLHVT")
+     (INSTANCE WALLACE_CSA_DUMMY_OP_groupi_g895__2883)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.000))
+          (PORT B (::0.000))
+          (IOPATH A Y (::0.203) (::0.130))
+          (IOPATH B Y (::0.183) (::0.123))
+        )
+     )
+  )
+)

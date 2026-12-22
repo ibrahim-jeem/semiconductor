@@ -24,7 +24,7 @@ set DESIGN_DIR "design_data"
 set DESIGN_NAME "$::env(TOP)"
 puts "TOP DESIGN SET TO: $DESIGN_NAME"
 set CLK_PORT "SYS_CLOCK" 
-set CLK_PERIOD "5.0" ;# unit depends on pdk; for gpdk045 the unit is ns
+set CLK_PERIOD "10.0" ;# unit depends on pdk; for gpdk045 the unit is ns
 
 set POWER_NET "VDD"
 set GROUND_NET "VSS"

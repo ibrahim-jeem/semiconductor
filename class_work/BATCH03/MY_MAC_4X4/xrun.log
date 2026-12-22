@@ -1,0 +1,48 @@
+xrun(64): 23.03-s011: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s011: Started on Dec 19, 2026 at 12:39:03 +06
+xrun
+	-sv
+	-access +rwc
+	+gui
+	rtl/top.sv
+	tb/TB_top.sv
+Recompiling... reason: file './rtl/top.sv' is newer than expected.
+	expected: Sat Dec 19 10:14:50 2026
+	actual:   Sat Dec 19 11:58:41 2026
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		TB_test
+        .Y(Y)
+           |
+xmelab: *W,CUVMPW (./tb/TB_top.sv,43|11): port sizes differ in port connection(12/8) for the instance(TB_test) .
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              25      25
+		Scalar wires:            2       -
+		Vectored wires:          4       -
+		Named events:            1       1
+		Always blocks:           2       2
+		Initial blocks:         15      15
+		Clocking blocks:         2       2
+		Clocking items:          5       5
+		Parallel blocks:         1       1
+		Pseudo assignments:      5       -
+		Assertions:              1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.TB_test:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED default: 1
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/cadence/lnx/xce_24/tools/xcelium/files/xmsimrc
+xcelium> ^C
+xcelium> exit
+xmsim: *W,NORUNCMD: No 'run' command issued.
+TOOL:	xrun(64)	23.03-s011: Exiting on Dec 19, 2026 at 12:39:20 +06  (total: 00:00:17)

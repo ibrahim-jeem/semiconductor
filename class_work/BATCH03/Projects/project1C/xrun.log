@@ -1,0 +1,30 @@
+xrun(64): 23.03-s011: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s011: Started on Dec 19, 2026 at 09:40:52 +06
+xrun
+	-sv
+	-access +rwc
+	+gui
+	rtl/alu_1c.sv
+	tb/tb_alu_1c.sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/cadence/lnx/xce_24/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_alu_1c.Ain tb_alu_1c.Bin tb_alu_1c.CONTin tb_alu_1c.SRST tb_alu_1c.SYS_CLOCK tb_alu_1c.Y
+Created probe 1
+xcelium> run
+--------------------------------------------------
+Project 1C verification completed
+Functional vectors checked: 4096
+Errors: 0
+--------------------------------------------------
+PASS
+Simulation complete via $finish(1) at time 81956 NS + 0
+./tb/tb_alu_1c.sv:108         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	23.03-s011: Exiting on Dec 19, 2026 at 10:37:14 +06  (total: 00:56:22)

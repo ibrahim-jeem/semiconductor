@@ -1,0 +1,19 @@
+s1(26Nov2026:22:10:05):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s2(26Nov2026:22:30:50):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s3(26Nov2026:22:41:42):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s4(27Nov2026:22:31:59):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s5(27Nov2026:22:32:47):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s6(28Nov2026:09:49:53):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s7(28Nov2026:10:34:49):  xrun -sv -access +rwc +gui rtl/top.sv tb/TB_top.sv 
+s8(28Nov2026:11:05:46):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s9(28Nov2026:11:09:31):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s10(28Nov2026:11:09:48):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s11(28Nov2026:11:31:30):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s12(28Nov2026:11:32:34):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s13(28Nov2026:11:33:52):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s14(28Nov2026:11:38:46):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s15(28Nov2026:11:46:19):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s16(28Nov2026:11:48:22):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s17(28Nov2026:12:01:47):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s18(28Nov2026:12:27:56):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 
+s19(28Nov2026:12:46:49):  xrun -sv -access +rwc rtl/top.sv tb/TB_top.sv 

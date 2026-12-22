@@ -1,36 +1,34 @@
 `timescale 1ns/1ps
 
 // Project 1C: 4-bit, 16-operation registered ALU
-// Interface follows ProjectNo1_Batch3_V1_Sent.pdf.
+
 module alu_1c (
     input  logic       SYS_CLOCK,
     input  logic       SRST,
-    input  logic [3:0] Ain,
-    input  logic [3:0] Bin,
-    input  logic [3:0] CONTin,
+    input  logic [3:0] Ain, Bin, CONTin,
     output logic [3:0] Y
 );
 
-    // Input pipeline registers
+// Input pipeline registers
     logic [3:0] A;
     logic [3:0] B;
     logic [3:0] ALU_CONT;
 
-    // Combinational ALU result and required status signals
+// Combinational ALU result and required status signals
     logic [3:0] ALU_OUT;
     logic Zero, Pos, Neg, GT, LT, EQ, GTS, LTS;
 
-    // Stage 1: capture the three input buses.
-    // Inputs are intentionally not reset; the assignment specifies SRST
-    // for the Y register.
+// Stage 1: capture the three input buses.
+// Inputs are intentionally not reset; the assignment specifies SRST
+// for the Y register.
     always_ff @(posedge SYS_CLOCK) begin
         A        <= Ain;
         B        <= Bin;
         ALU_CONT <= CONTin;
     end
 
-    // Combinational 16-operation ALU. Results are 4-bit values, so
-    // arithmetic naturally wraps modulo 16.
+// Combinational 16-operation ALU. Results are 4-bit values, so
+// arithmetic naturally wraps modulo 16.
     always_comb begin
         ALU_OUT = 4'b0000;
         case (ALU_CONT)

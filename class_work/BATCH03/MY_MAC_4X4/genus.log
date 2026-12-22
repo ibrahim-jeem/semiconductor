@@ -1,0 +1,75 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[12:40:08.095609] Configured Lic search path (21.01-s002): 5280@cadence
+
+Version: 21.18-s082_1, built Tue Jul 18 00:08:41 PDT 2023
+Options: -files synth/genus_script.tcl 
+Date:    Sat Dec 19 12:40:08 2026
+Host:    cadence (x86_64 w/Linux 3.10.0-1160.el7.x86_64) (8cores*32cpus*2physical cpus*Intel(R) Xeon(R) CPU E5-2440 v2 @ 1.90GHz 20480KB) (197849384KB)
+PID:     32643
+OS:      Red Hat Enterprise Linux Server release 7.9 (Maipo)
+
+
+[12:40:08.302609] Periodic Lic check successful
+[12:40:08.302641] Feature usage summary:
+[12:40:08.302643] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (18 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source synth/genus_script.tcl
+#@ Begin verbose source ./synth/genus_script.tcl
+@file(genus_script.tcl) 11: set LIB_PATH lib_gpdk045/lib_lvt/slow_vdd1v0_basicCells_lvt.lib
+@file(genus_script.tcl) 21: set RTL_PATH ../rtl
+@file(genus_script.tcl) 22: set SDC_FILE ../constraints/top.sdc
+@file(genus_script.tcl) 24: set _REPORTS_PATH reports
+@file(genus_script.tcl) 25: set _OUTPUTS_PATH outputs
+@file(genus_script.tcl) 32: set_db init_lib_search_path [file dirname $LIB_PATH]
+  Setting attribute of root '/': 'init_lib_search_path' = lib_gpdk045/lib_lvt
+@file(genus_script.tcl) 38: set_db init_hdl_search_path $RTL_PATH
+  Setting attribute of root '/': 'init_hdl_search_path' = ../rtl
+@file(genus_script.tcl) 44: file mkdir $_REPORTS_PATH
+@file(genus_script.tcl) 45: file mkdir $_OUTPUTS_PATH
+@file(genus_script.tcl) 46: file mkdir $_REPORTS_PATH/Gen
+@file(genus_script.tcl) 47: file mkdir $_REPORTS_PATH/Map
+@file(genus_script.tcl) 48: file mkdir $_REPORTS_PATH/Opt
+@file(genus_script.tcl) 54: read_libs $LIB_PATH
+Error   : File error. [FILE-100] [::legacy::set_attribute]
+        : Cannot open file 'lib_gpdk045/lib_lvt/slow_vdd1v0_basicCells_lvt.lib'
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : A library file does not exist. [LBR-68] [::legacy::set_attribute]
+        : File 'lib_gpdk045/lib_lvt/slow_vdd1v0_basicCells_lvt.lib' could not be found. File '<none>' was the last file that was successfully read in.
+        : Make sure that the library file exists or check for a typo in the file name.
+Error   : The data value for this attribute is invalid. [TUI-24] [::legacy::set_attribute]
+        : The value '  { lib_gpdk045/lib_lvt/slow_vdd1v0_basicCells_lvt.lib } ' cannot be set for attribute 'library'.
+        : To see the usage/description for this attribute, type '::legacy::set_attribute -h <attr_name> *' (in legacy UI mode) or 'help * <attr_name> -detail' (in CUI mode).
+#@ End verbose source ./synth/genus_script.tcl
+1
+Encountered problems processing file: synth/genus_script.tcl
+WARNING: This version of the tool is 1249 days old.
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 93s, ST: 23s, FG: 23s, CPU: 16.9%}, MEM {curr: 1.0G, peak: 1.0G, phys curr: 0.2G, phys peak: 0.2G}, SYS {load: 2.3, cpu: 32, total: 188.7G, free: 3.7G}
+
+Another Ctrl-C within 1 second will terminate the tool.
+CURRENT RESOURCES: RT {elapsed: 95s, ST: 23s, FG: 23s, CPU: 16.9%}, MEM {curr: 1.0G, peak: 1.0G, phys curr: 0.2G, phys peak: 0.2G}, SYS {load: 2.3, cpu: 32, total: 188.7G, free: 3.7G}
+@genus:root: 2> clear
+@genus:root: 3> exit
+
+Lic Summary:
+[12:41:53.301160] Cdslmd servers: cadence
+[12:41:53.301203] Feature usage summary:
+[12:41:53.301203] Genus_Synthesis
+
+Normal exit.

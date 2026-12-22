@@ -18,6 +18,8 @@ Citation Example:
 
 module TB_top;
 
+timeunit 1ns;
+timeprecision 1ps;
 
 logic [3:0] A, B;
 logic [3:0] SUM;
@@ -94,10 +96,10 @@ endtask : check
 		repeat (10)		
 		begin 			
 			fork	
-                        gen (1,15,1,15);
+            gen (1,15,1,15);
 			monitor();
-			
-                        join
+
+            join
 		end
                 
                 
@@ -105,7 +107,7 @@ endtask : check
 	        begin
 			check();  
 		 		
-		end
+		    end
 		
 		join		
 
